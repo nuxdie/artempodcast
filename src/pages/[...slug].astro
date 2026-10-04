@@ -14,7 +14,7 @@ export async function getStaticPaths() {
 
 const { episode } = Astro.props;
 const { Content } = await render(episode);
-const mediaBase = 'https://media.artempodcast.com/';
+const mediaBase = 'https://podcast-media.tsatsin.com/';
 const audioUrl = mediaBase + episode.data.audio;
 ---
 

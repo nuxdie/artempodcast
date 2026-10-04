@@ -2,8 +2,8 @@ import type { APIRoute } from 'astro';
 import { getCollection } from 'astro:content';
 import { render } from 'astro:content';
 
-const site = 'https://artempodcast.com';
-const mediaBase = 'https://media.artempodcast.com/';
+const site = 'https://podcast.tsatsin.com';
+const mediaBase = 'https://podcast-media.tsatsin.com/';
 const title = 'ArtemPodcast';
 const authorName = 'Artem';
 const authorEmail = 'u4q59hqf@tsatsin.com';
@@ -79,6 +79,7 @@ export const GET: APIRoute = async () => {
     <sy:updatePeriod>hourly</sy:updatePeriod>
     <sy:updateFrequency>1</sy:updateFrequency>
     <atom:link href="${site}/index.xml" rel="self" type="application/rss+xml" />
+    <itunes:new-feed-url>${site}/index.xml</itunes:new-feed-url>
     <googleplay:email>${escapeXml(authorEmail)}</googleplay:email>
     <webMaster>${escapeXml(authorEmail)} (${escapeXml(authorName)})</webMaster>
     <managingEditor>${escapeXml(authorEmail)} (${escapeXml(authorName)})</managingEditor>
